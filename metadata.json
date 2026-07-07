@@ -1,0 +1,6 @@
+{
+  "name": "CampusERP",
+  "description": "An enterprise-grade college student ERP mobile application for managing courses, attendance, fees, exams, and AI-powered assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
